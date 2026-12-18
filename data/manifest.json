@@ -1,0 +1,90 @@
+{
+ "drugsfda": {
+  "export_date": "2026-12-16",
+  "total_records": 29518,
+  "parts": [
+   {
+    "url": "https://download.open.fda.gov/drug/drugsfda/drug-drugsfda-0001-of-0001.json.zip",
+    "sha256": "e870ee7d8989133b8c98486fe9e14aabe0fb7e5eb80253b6ef06ed25dcf6e37f"
+   }
+  ],
+  "records_read": 29518,
+  "records_kept": 29518
+ },
+ "ndc": {
+  "export_date": "2026-12-16",
+  "total_records": 138961,
+  "parts": [
+   {
+    "url": "https://download.open.fda.gov/drug/ndc/drug-ndc-0001-of-0001.json.zip",
+    "sha256": "634bd5422b2cd9d2b9b738710325f15fb54abba4a6dd951ddcde9ea597b26d2d"
+   }
+  ],
+  "records_read": 138961,
+  "records_kept": 138961
+ },
+ "label": {
+  "export_date": "2026-12-16",
+  "total_records": 266000,
+  "parts": [
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0001-of-0014.json.zip",
+    "sha256": "49076e46f25664c259e1312e8e89e213f4cc956ced4e6bb72d4fd2f7deaf7d35"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0002-of-0014.json.zip",
+    "sha256": "213efa506a652b070dfb6b304bbabce345279dc8989acbd757eefc1aea59c12c"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0003-of-0014.json.zip",
+    "sha256": "92ef16772124cfab684cb8136739a43f0be719576dd86aa516a1983a7bc4fbaf"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0004-of-0014.json.zip",
+    "sha256": "004f27fdbc0b7a26b660a46a98415d3667acda197c0d4c726c25ac18bb020d88"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0005-of-0014.json.zip",
+    "sha256": "fa985691e8a18ff6ce21cfdf6a70cb5d3ea34c3e52e9eb95007480fa66e12624"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0006-of-0014.json.zip",
+    "sha256": "84a03850ccb1347d484ebe943f47b2ecea95c5a0b1cf0f2c134d449830167209"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0007-of-0014.json.zip",
+    "sha256": "a2bcec0d6bf1395c04501fdb155d3c49c89f096fb411a2a853fe7bb532a843ad"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0008-of-0014.json.zip",
+    "sha256": "a87cf77b583f28b40cceef324eb1025128c0b010eccb32b0277dbb41cf3f28e0"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0009-of-0014.json.zip",
+    "sha256": "e41a4bf93be32d1a9007732cd6a6a7eb522cdde4bafd024e2a3dd99ef998526a"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0010-of-0014.json.zip",
+    "sha256": "429da39f1010d06e0f919ae9498746bea3f6a5bbc6bd360c618fe74b148855c2"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0011-of-0014.json.zip",
+    "sha256": "a07a0b7c902c1a16df07a796aea7481a29a98cc7e4c3b96a8e49872e3c8a2adf"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0012-of-0014.json.zip",
+    "sha256": "480d5a713383b78338e6318b822039c08eddb4e069f3ceb104d6afd65f0fb6ff"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0013-of-0014.json.zip",
+    "sha256": "990707f2b0de686cd725c5a0bd4e51557372ab337b70e0a25f41b99af5a3c1ab"
+   },
+   {
+    "url": "https://download.open.fda.gov/drug/label/drug-label-0014-of-0014.json.zip",
+    "sha256": "5c075a9e319e7bec148ec3892eef5d297c3623f91b662da85c7dacc996bb68a9"
+   }
+  ],
+  "records_read": 266000,
+  "records_kept": 40950
+ }
+}
